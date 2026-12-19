@@ -34,11 +34,13 @@ As part of this project, I wanted to reflect the information I had gained from t
 
 Creating the metadata behind Ontario Samplers was also not a fast process. Items were added one by one, opening links, copying descriptions and data, reflecting on the samplers themselves and the details I wanted to capture in the collection. While the end product website facilitates more efficient analysis, the process of building it to that point, is no quick feat.
 
-<img width="500" height="195" alt="bundle_exec1" src="https://github.com/user-attachments/assets/17a63cc6-9312-4262-bce2-ffe8ecca4e4f" />
+<img width="600" height="234" alt="bundle_exec1" src="https://github.com/user-attachments/assets/7d5a3b7f-1a49-40ea-a087-440a51f6e71b" />
+
 
 Stitching the five embroidered pieces for this unessay took over 50 hours in total. It is difficult to qualify this type of work in comparison to other forms of academic study, just as digital history cannot be accurately compared to traditional modes of scholarship. The process is fundamentally different and transforms the nature of study. These reflections are in large part the things I was thinking about while stitching across many hours, giving myself time to contemplate the act of embroidery, the historical samplers I am studying, and my digital experiment.
 
-<img width="500" height="60" alt="generate_embroidery1" src="https://github.com/user-attachments/assets/422d26f7-da60-4f8c-ab90-daf795748f75" />
+<img width="600" height="73" alt="generate_embroidery1" src="https://github.com/user-attachments/assets/af7c6786-51bb-4ae2-9153-0a782d24abe2" />
+
 
 
 ## **Iterations**
@@ -102,7 +104,7 @@ Stitching the word cloud, and making decisions on how to arrange the terms both 
 ## **Loose Threads: A Conclusion**
 
 {% include essay/feature/aside.html
-   src=objectid="demo_001"](https://github.com/user-attachments/assets/93f903b6-7123-48c2-b46c-db867794c7fc
+   src=https://github.com/user-attachments/assets/93f903b6-7123-48c2-b46c-db867794c7fc
    text="Ends of threads used in this project." %}
 
 I have been stitching for nearly six years. I have been coding for 3 months. Naturally, one of these acts comes a lot more naturally to me than the other.
