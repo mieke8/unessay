@@ -16,6 +16,8 @@ This is part of an ongoing project. Approximately 300 samplers are in this onlin
 
 ## **Making Her Mark**
 
+![Word cloud of embroidery signatures](objects/word_cloud.jpg)
+
 While samplers are visual objects, most of the samplers in the Ontario Samplers collection are simultaneously textual objects, and thus bring in the possibility of textual analysis. The text on samplers appears in two main categories (three if you include the rows of alphabets): the sampler maker's signature and the sampler verse. Not all samplers have one or both of these elements, but they are common throughout the collection.
 
 The verses are typically copies from the Bible, religious hymns, or other samplers. I have created a searchable subject tag in CollectionBuilder to organize the sources of various verses. The existing collection demonstrates the large variety of sources selected for samplers, with the most common verses appearing only a couple of times. With a bigger corpus, it could be interesting to analyze the variations in how verses from the same source are stitched, what variations there are in the wording or translations, and assessing mistakes or unintentional variations the sampler maker made. 
@@ -50,12 +52,11 @@ As there is a great deal of variation in the individual terms that appear in sig
 | 1         | my       | small; light blue   |
 | 1         | for      | small; light blue   |
 
+{% include essay/feature/scrolly-end.html %}
 
 This exercise highlights the way that sampler makers referred to their samplers and the trends in terminology. Most of these signatures denote the labour involved in the process -- 'this work,' 'worked in [year]', 'wrought'. Some call attention to the act of completion -- 'finished', 'ended', 'done', 'executed'. Some reference to the textile nature of the sampler -- 'sewed', 'cloth' -- while one used the term 'engraved' instead, giving the thread a new tactile quality. While there are many references to the sampler as an object, the sampler maker might reference herself as well (as this was a highly gendered practice, though not exclusively), generally in the third person. Most samplers were made 'by' the stitcher, but several were made 'for' or given 'to' someone else.
 
 Stitching the word cloud, and making decisions on how to arrange the terms both aesthetically and thematically, gave me a chance to reflect on how samplers were presented and conceptualized in the act of sampler making itself.
-
-{% include essay/feature/scrolly-end.html %}
 
 
 
