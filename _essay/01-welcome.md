@@ -20,7 +20,7 @@ Digitizing a material object transforms it. The online catalogue lends it a new 
 
 ## Embroidered Pedagogy
 
-{% include essay/feature/image-gallery.html objectid="/assets/img/age_of_maker.jpg" %}
+{% include essay/feature/aside.html objectid="/assets/img/age_of_maker.jpg" %}
 
 text
 
