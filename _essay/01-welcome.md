@@ -1,5 +1,5 @@
 ---
-title: Unessay
+title: Embroidered Unessay
 order: 1
 ---
 
@@ -16,9 +16,13 @@ The diffusion of this form of artifact across so many different institutions com
 
 The Ontario Samplers website is intended to bridge these gaps across dozens of museums, and bring together this specific type of artifact for closer analysis as a single collection. CollectionBuilder offers features such as a timeline, a map tool of where collection items are located, and subject tagging which I have used to tag elements found on samplers. These features make it simpler to visualize differences, similarities, and trends across all of the samplers found in various Ontario museums. This is part of an ongoing project. Approximately 300 samplers are in this online collection, but efforts to locate other samplers, especially non-digitized ones, are ongoing. 
 
-Digitizing a material object transforms it. The online catalogue lends it a new material quality, made up of pixels and 1s and 0s, in the layout of the webpage, the details that are described and brought attention to. In this project, I sought to play with this digital transformation from historical samplers as a tactile objects, to digital objects in online collections, to embroidering the information I gleaned from the digital experiment, and then finally digitizing that process in this wepage. These are the results.
+Digitizing a material object transforms it. The online catalogue lends it a new material quality, made up of pixels and 1s and 0s, in the layout of the webpage, the details that are described and brought attention to. In this project, I sought to play with this digital transformation from historical samplers as a tactile objects, to digital objects in online collections, to embroidering the information I gleaned from the digital experiment, and then finally digitizing that process in this webpage. These are the results.
 
 ## Embroidered Pedagogy
+
+{% include essay/feature/image-gallery.html objectid="/assets/img/age_of_maker.jpg" %}
+
+text
 
 <img width="500" height="1073" alt="age_of_maker1" src="https://github.com/user-attachments/assets/63f5888e-d466-4c5a-97ae-33ddd2619cf7" />
 {% include essay/feature/aside.html text="Chart of the number of samplers made, organized by the age of the maker." %}
