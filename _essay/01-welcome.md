@@ -20,7 +20,7 @@ This is part of an ongoing project. Approximately 300 samplers are in this onlin
 
 Samplers are not pieces of artwork made in isolation. Sampler makers took design ideas from pattern books and magazines, religious verses from the Bible and books of hymns, and most especially, inspiration from other sampler makers. Where sampler-making was taught in schools, the teacher would often design layouts for their pupils to copy. Samplers made by siblings often share design elements such as layout, choice of alphabet style, and the presentation of the maker's signature.
 
-{% include essay/feature/image-gallery.html objectid="samp0093;samp0094;samp0099;samp0100;samp0102;samp0103;samp0116;samp0117;samp0039;samp0040;samp0043;samp0044;samp0045" %}
+{% include essay/feature/image-gallery.html objectid="samp0093;samp0094;samp0102;samp0103;samp0043;samp0044;samp0045" %}
 
 In *[A]lphabet Sampler*, I wanted to examine the variety in representations of the letter 'A' throughout the sampler corpus. I viewed each image, compiled in the metadata, and traced the stitches in my patterning software each time I found a novel form.{% include essay/feature/aside.html text="While not a traditional tool of the digital humanities, I would like to consider the cross stitch pattern maker WinStitch as a valuable digital historical resource. Creating a pattern from a historical sampler, inputting each hundred-year-old stitch into a pixel grid, involves close analysis to the material form of samplers, made possible by the hard work of digitization by museum professionals." %} The vast majority of these 'A's appear on only one sampler, and some may have been mistakes as the sampler maker added an extra stitch here or there. 
 
