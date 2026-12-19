@@ -4,7 +4,7 @@ order: 1
 ---
 
 {% include essay/feature/image-gallery.html objectid="/assets/img/date_stitched.jpg;/assets/img/accession_date.jpg;/assets/img/age_of_maker.jpg;/assets/img/alphabet_sampler.jpg;/assets/img/word_cloud.jpg" %} 
-{% Five embroidered charts created for this unessay showing information about samplers in the Ontario Samplers collection. From left to right: Chart showing number of samplers made per 5-year period; chart showing date samplers were accessioned by museums per decade; chart showing the age of sampler makers when they stitched their samplers; chart showing the variety of ways the letter 'A' was stitched on samplers in the collection; and a word cloud of common words found in sampler signatures." %}
+{% include essay/feature/aside.html text="Five embroidered charts created for this unessay showing information about samplers in the Ontario Samplers collection. From left to right: Chart showing number of samplers made per 5-year period; chart showing date samplers were accessioned by museums per decade; chart showing the age of sampler makers when they stitched their samplers; chart showing the variety of ways the letter 'A' was stitched on samplers in the collection; and a word cloud of common words found in sampler signatures." %}
 
 ## **Starting Stitches: Introductory Notes**
 
