@@ -16,8 +16,6 @@ This is part of an ongoing project. Approximately 300 samplers are in this onlin
 
 ## **Making Her Mark**
 
-{% include essay/feature/scrolly-media.html objectid="/objects/word_cloud.jpg" layout="sidecar" %}
-
 While samplers are visual objects, most of the samplers in the Ontario Samplers collection are simultaneously textual objects, and thus bring in the possibility of textual analysis. The text on samplers appears in two main categories (three if you include the rows of alphabets): the sampler maker's signature and the sampler verse. Not all samplers have one or both of these elements, but they are common throughout the collection.
 
 The verses are typically copies from the Bible, religious hymns, or other samplers. I have created a searchable subject tag in CollectionBuilder to organize the sources of various verses. The existing collection demonstrates the large variety of sources selected for samplers, with the most common verses appearing only a couple of times. With a bigger corpus, it could be interesting to analyze the variations in how verses from the same source are stitched, what variations there are in the wording or translations, and assessing mistakes or unintentional variations the sampler maker made. 
@@ -27,6 +25,8 @@ An even more common element on samplers, and one with more uniform conventions, 
 After transcribing the signatures of sampler's in the collection, I used Voyant and Google Sheets for a textual analysis of the structure and words used in the signatures. 
 
 As there is a great deal of variation in the individual terms that appear in signatures, given that the majority of the terms refer the a name, date, or age. Further analysis on this part of the signatures would be interesting, but I decided to isolate for 'self-referential' terms, or terms that refer to the sampler or sampler-making process. Of the 301 samplers in the collection, 240 had a signature, and 58 of those had self-referential terms. Using Voyant, I found the frequency of those terms and converted it into a word cloud which I stitched. I decided to standardize spelling (ex. don and done, sampler/sempler/semplor, sewed/sowd, made by/fait par) for ease of analysis, though this variation is also interesting. {% include essay/feature/aside.html text="In some cases, it may have been the better idea to include these variations. For example, I included the sample/sampler as separate variants, but combined sampler, sempler, and semplor. However, once I had begun stitching the word cloud, making alterations or adding words would have added many hours to the project; this differentiates it from the digital form of the word cloud where such changes take the matter of seconds." %}
+
+{% include essay/feature/scrolly-media.html objectid="/objects/word_cloud.jpg" layout="sidecar" %}
 
 | Word     | Frequency | Stitched Appearance |
 | -------- | --------- | ------------------- |
@@ -53,4 +53,8 @@ As there is a great deal of variation in the individual terms that appear in sig
 This exercise highlights the way that sampler makers referred to their samplers and the trends in terminology. Most of these signatures denote the labour involved in the process -- 'this work,' 'worked in [year]', 'wrought'. Some call attention to the act of completion -- 'finished', 'ended', 'done', 'executed'. Some reference to the textile nature of the sampler -- 'sewed', 'cloth' -- while one used the term 'engraved' instead, giving the thread a new tactile quality. While there are many references to the sampler as an object, the sampler maker might reference herself as well (as this was a highly gendered practice, though not exclusively), generally in the third person. Most samplers were made 'by' the stitcher, but several were made 'for' or given 'to' someone else.
 
 Stitching the word cloud, and making decisions on how to arrange the terms both aesthetically and thematically, gave me a chance to reflect on how samplers were presented and conceptualized in the act of sampler making itself.
+
+{% include essay/feature/scrolly-end.html %}{% endraw %}
+
+
 
