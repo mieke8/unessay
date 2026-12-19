@@ -3,21 +3,25 @@ title: Unessay
 order: 1
 ---
 
+{% include essay/feature/image-gallery.html objectid="/assets/img/date_stitched.jpg;/assets/img/accession_date.jpg;/assets/img/age_of_maker.jpg;/assets/img/alphabet_sampler.jpg;/assets/img/word_cloud.jpg"%}
+
+[Five embroidered charts created for this unessay showing information about samplers in the Ontario Samplers collection. From left to right: Chart showing number of samplers made per 5-year period; chart showing date samplers were accessioned by museums per decade; chart showing the age of sampler makers when they stitched their samplers; chart showing the variety of ways the letter 'A' was stitched on samplers in the collection; and a word cloud of common words found in sampler signatures.]
+
+
 ## **Starting Stitches: Introductory Notes**
 
 Hundreds of embroidery samplers are preserved in museum collections across the province of Ontario. These samplers were made by girls and young women in the seventeenth, eighteenth, and nineteenth centuries in Canada, the British Isles, the United States, and elsewhere in North America and Europe. 
 
 The diffusion of this form of artifact across so many different institutions complicates the academic study of these objects. While many of these museums have digital catalogues, there remain many without the resources (money or time) to build and maintain online collections, especially among smaller municipal museums. Different museums may catalogue or describe samplers in differing ways.{% include essay/feature/aside.html text="I found the samplers in this collection by keyword searching 'sampler', 'embroidery', 'needlework' in museum catalogues. See Ted Underwood, 'Theorizing Research Practices We Forgot to Theorize Twenty Years Ago,' *Representations*, vol. 127, no. 1, Aug. 2014, pp. 64–72, [link](https://www-jstor-org.proxy.library.carleton.ca/stable/10.1525/rep.2014.127.1.64) for a discussion on searching as a digital humanities practice." %}
 
-The Ontario Samplers website is intended to bridge these gaps across dozens of museums, and bring together this specific type of artifact for closer analysis as a single collection. CollectionBuilder offers features such as a timeline, a map tool of where collection items are located, and subject tagging which I have used to tag elements found on samplers. These features make it simpler to visualize differences, similarities, and trends across all of the samplers found in various Ontario museums. 
+The Ontario Samplers website is intended to bridge these gaps across dozens of museums, and bring together this specific type of artifact for closer analysis as a single collection. CollectionBuilder offers features such as a timeline, a map tool of where collection items are located, and subject tagging which I have used to tag elements found on samplers. These features make it simpler to visualize differences, similarities, and trends across all of the samplers found in various Ontario museums. This is part of an ongoing project. Approximately 300 samplers are in this online collection, but efforts to locate other samplers, especially non-digitized ones, are ongoing. 
 
-This is part of an ongoing project. Approximately 300 samplers are in this online collection, but efforts to locate other samplers, especially non-digitized ones, are ongoing. 
+Digitizing a material object transforms it. The online catalogue lends it a new material quality, made up of pixels and 1s and 0s, in the layout of the webpage, the details that are described and brought attention to. In this project, I sought to play with this digital transformation from historical samplers as a tactile objects, to digital objects in online collections, to embroidering the information I gleaned from the digital experiment, and then finally digitizing that process in this wepage. These are the results.
 
 ## Embroidered Pedagogy
 
-{% include essay/feature/aside.html
-  src="https://github.com/user-attachments/assets/5180dd59-b589-4a8d-b0e5-e3a5ba5718ef"
-   text="Chart of the number of samplers made, organized by the age of the maker." %}
+<img width="500" height="1073" alt="age_of_maker1" src="https://github.com/user-attachments/assets/63f5888e-d466-4c5a-97ae-33ddd2619cf7" />
+{% include essay/feature/aside.html text="Chart of the number of samplers made, organized by the age of the maker." %}
 
 Sampler-making played a role in many girls' educations, teaching her how to sew and embroider, which were useful practical skills for homemaking in adulthood, as well as underlining valued aspects of her moral education as she stitched Biblical verses and religious hymns. The practice of stitching allows for a methodical, contemplative process, that may allow the stitcher to internalize or at least reflect on the teaching for a longer period of time.
 
@@ -25,17 +29,14 @@ Sewing alphabets on samplers, sometimes repeating the letters multiple times, st
 
 {% include essay/feature/image-gallery.html objectid="/assets/img/dobbs1.jpg;/assets/img/dobbs2.jpg;/assets/img/dobbs3.jpg;/assets/img/dobbs4.jpg;/assets/img/dobbs5.jpg" alt="Maria Dobbs' Embroidery Notebook, Wellington County Museum" source="Wellington County Museum, 2000.34.1"%}
 
-[Maria Dobbs' nineteenth century embroidery notebook. In combining my embroidered pieces and my written reflection, I took inspiration from Maria Dobbs' work, transformed into a digital medium]
-
-<img style="float: right;" src="https://github.com/user-attachments/assets/5180dd59-b589-4a8d-b0e5-e3a5ba5718ef" />
-
+[Maria Dobbs' nineteenth century embroidery notebook. In combining my embroidered pieces and my written reflection, I took inspiration from Maria Dobbs' work, transformed into a digital medium.]
 
 As part of this project, I wanted to reflect the information I had gained from the digital presentation of this collection. I could manipulate objects in CollectionBuilder and Google Sheets to glean patterns and trends such as when samplers were made, how old girls were when they stitched their samplers, when museums accessioned these objects, the variation of certain stitched elements, and the textual structure of sampler signatures. These would all make interesting charts and tables, and will lead to further close analysis, but I wanted to convert this data back into a physical form, extract it from the digital.
 
 Creating the metadata behind Ontario Samplers was also not a fast process. Items were added one by one, opening links, copying descriptions and data, reflecting on the samplers themselves and the details I wanted to capture in the collection. While the end product website facilitates more efficient analysis, the process of building it to that point, is no quick feat.
 
 <img width="600" height="234" alt="bundle_exec1" src="https://github.com/user-attachments/assets/7d5a3b7f-1a49-40ea-a087-440a51f6e71b" />
-
+{% include essay/feature/aside.html text="Website build details from the terminal in VSCode." %}
 
 Stitching the five embroidered pieces for this unessay took over 50 hours in total. It is difficult to qualify this type of work in comparison to other forms of academic study, just as digital history cannot be accurately compared to traditional modes of scholarship. The process is fundamentally different and transforms the nature of study. These reflections are in large part the things I was thinking about while stitching across many hours, giving myself time to contemplate the act of embroidery, the historical samplers I am studying, and my digital experiment.
 
@@ -46,6 +47,8 @@ Stitching the five embroidered pieces for this unessay took over 50 hours in tot
 ## **Iterations**
 
 <img width="600" height="442" alt="alphabet_sampler1" src="https://github.com/user-attachments/assets/4fca9593-1d7b-4986-b859-8e18f7ff81d3" />
+{% include essay/feature/aside.html text="An embroidered alphabet sampler, made up only of the letter A." %}
+
 
 Samplers are not pieces of artwork made in isolation. Sampler makers took design ideas from pattern books and magazines, religious verses from the Bible and books of hymns, and most especially, inspiration from other sampler makers. Where sampler-making was taught in schools, the teacher would often design layouts for their pupils to copy.{% include essay/feature/aside.html text="Betty Ring, Girlhood Embroidery: American Samplers and Pictorial Needlework, 1650-1850, vol. 1 (Alfred A. Knopf, 1993), 18." %} Samplers made by siblings often share design elements such as layout, choice of alphabet style, and the presentation of the maker's signature.
 
@@ -58,9 +61,10 @@ By assembling the Ontario Samplers collection, there is a vast resource in which
 At the same time as the *[A]lphabet Sampler* draws attention to the variety of representations of a letter, it also represents a flaw in the entire project.  In this embroidery, the viewer can examine how one letter was stitched in its myriad variations, but it is taken away from the rest of the font and its context. With Ontario Samplers, I bring together samplers from dozens of institutions, allowing greater access and cross-comparison, but it also decontextualizes the samplers from their provenance. With the website, one can analyze elements and trends in these samplers, but it does not allow a fulsome understanding of the sampler's maker or the other material and textual evidence of their lives.
 
 
-## **Making Her Mark**
+## **Making Her Mark: Sampler Signatures**
 
 <img width="600" height="376" alt="word_cloud1" src="https://github.com/user-attachments/assets/da6cbaaa-7487-4b76-8630-0874edc23ca5" />
+{% include essay/feature/aside.html text="A stitched word cloud showing the frequency of words used in sampler signatures." %}
 
 While samplers are visual objects, most of the samplers in the Ontario Samplers collection are simultaneously textual objects, and thus bring in the possibility of textual analysis. The text on samplers appears in two main categories (three if you include the rows of alphabets): the sampler maker's signature and the sampler verse. Not all samplers have one or both of these elements, but they are common throughout the collection.
 
@@ -103,9 +107,8 @@ Stitching the word cloud, and making decisions on how to arrange the terms both 
 
 ## **Loose Threads: A Conclusion**
 
-{% include essay/feature/aside.html
-   src="https://github.com/user-attachments/assets/93f903b6-7123-48c2-b46c-db867794c7fc"
-   text="Ends of threads used in this project." %}
+<img width="600" height="450" alt="threadends" src="https://github.com/user-attachments/assets/fa1df619-1d8c-49f5-adea-18a1535d9c36" />
+{% include essay/feature/aside.html text="The cut-off ends of threads used in this project." %}
 
 I have been stitching for nearly six years. I have been coding for 3 months. Naturally, one of these acts comes a lot more naturally to me than the other.
 
