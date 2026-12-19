@@ -16,18 +16,18 @@ This is part of an ongoing project. Approximately 300 samplers are in this onlin
 ## Embroidered Pedagogy
 
 {% include essay/feature/aside.html
-   objectid="assets/img/age_of_maker.jpg"
-   text="Context about this item" %}
+  src="https://github.com/user-attachments/assets/5180dd59-b589-4a8d-b0e5-e3a5ba5718ef"
+   text="Chart of the number of samplers made, organized by the age of the maker." %}
 
 Sampler-making played a role in many girls' educations, teaching her how to sew and embroider, which were useful practical skills for homemaking in adulthood, as well as underlining valued aspects of her moral education as she stitched Biblical verses and religious hymns. The practice of stitching allows for a methodical, contemplative process, that may allow the stitcher to internalize or at least reflect on the teaching for a longer period of time.
 
-Sewing alphabets on samplers, sometimes repeating the letters multiple times, starts to form muscle memory of how the stitches are shaped, not dissimilar to how handwriting is taught. Biblical and moral verses both gave the sampler maker the opportunity to practice this form of writing in thread, but also reflect the morals and values she was being taught. Beyond religious verses, embroidery samplers were used to teach other subjects such as geography, history, and math.{% include essay/feature/aside.html text="See, for example, a workbook by Maria Dobbs who embroidered her lessons alongside her written notes; Maria Dobbs, Embroidery Notebook, 2000.34.1, Wellington County Museum, Fergus, Ontario." %} It takes me about 15 minutes to an hour to stitch each word, depending on the length of the word or if stitches need to be undone and redone. An individual word, or line, or passage, is contemplated for a significantly longer period of time than when writing it by hand.{% include essay/feature/aside.html  objectid="/assets/img/dobbs1.jpg;/assets/img/dobbs2.jpg;/assets/img/dobbs3.jpg;/assets/img/dobbs4.jpg;/assets/img/dobbs5.jpg" text="Maria Dobbs' Embroidery Notebook, Wellington County Museum" source="Wellington County Museum, 2000.34.1" %}
+Sewing alphabets on samplers, sometimes repeating the letters multiple times, starts to form muscle memory of how the stitches are shaped, not dissimilar to how handwriting is taught. Biblical and moral verses both gave the sampler maker the opportunity to practice this form of writing in thread, but also reflect the morals and values she was being taught. Beyond religious verses, embroidery samplers were used to teach other subjects such as geography, history, and math.{% include essay/feature/aside.html text="See, for example, a workbook by Maria Dobbs who embroidered her lessons alongside her written notes; Maria Dobbs, Embroidery Notebook, 2000.34.1, Wellington County Museum, Fergus, Ontario." %} It takes me about 15 minutes to an hour to stitch each word, depending on the length of the word or if stitches need to be undone and redone. An individual word, or line, or passage, is contemplated for a significantly longer period of time than when writing it by hand.
 
 {% include essay/feature/image-gallery.html objectid="/assets/img/dobbs1.jpg;/assets/img/dobbs2.jpg;/assets/img/dobbs3.jpg;/assets/img/dobbs4.jpg;/assets/img/dobbs5.jpg" alt="Maria Dobbs' Embroidery Notebook, Wellington County Museum" source="Wellington County Museum, 2000.34.1"%}
 
 [Maria Dobbs' nineteenth century embroidery notebook. In combining my embroidered pieces and my written reflection, I took inspiration from Maria Dobbs' work, transformed into a digital medium]
 
-<img style="float: right;" src="assets/img/age_of_maker.jpg" />
+<img style="float: right;" src="https://github.com/user-attachments/assets/5180dd59-b589-4a8d-b0e5-e3a5ba5718ef" />
 
 
 As part of this project, I wanted to reflect the information I had gained from the digital presentation of this collection. I could manipulate objects in CollectionBuilder and Google Sheets to glean patterns and trends such as when samplers were made, how old girls were when they stitched their samplers, when museums accessioned these objects, the variation of certain stitched elements, and the textual structure of sampler signatures. These would all make interesting charts and tables, and will lead to further close analysis, but I wanted to convert this data back into a physical form, extract it from the digital.
@@ -47,11 +47,7 @@ Stitching the five embroidered pieces for this unessay took over 50 hours in tot
 
 Samplers are not pieces of artwork made in isolation. Sampler makers took design ideas from pattern books and magazines, religious verses from the Bible and books of hymns, and most especially, inspiration from other sampler makers. Where sampler-making was taught in schools, the teacher would often design layouts for their pupils to copy.{% include essay/feature/aside.html text="Betty Ring, Girlhood Embroidery: American Samplers and Pictorial Needlework, 1650-1850, vol. 1 (Alfred A. Knopf, 1993), 18." %} Samplers made by siblings often share design elements such as layout, choice of alphabet style, and the presentation of the maker's signature.
 
-{% include essay/feature/image-gallery.html objectid="samp0093;samp0094;samp0102;samp0103;samp0044;samp0045" %}
-
-{% include essay/feature/aside.html
-   objectid="samp0093;samp0094;samp0102;samp0103;samp0044;samp0045"
-   text="Context about this item" %}
+{% include essay/feature/image-gallery.html objectid="samp0093;samp0094;samp0102;samp0103" %}
 
 In *[A]lphabet Sampler*, I wanted to examine the variety in representations of the letter 'A' throughout the sampler corpus. I viewed each image, compiled in the metadata, and traced the stitches in my patterning software each time I found a novel form.{% include essay/feature/aside.html text="While not a traditional tool of the digital humanities, I would like to consider the cross stitch pattern maker WinStitch as a valuable digital historical resource. Creating a pattern from a historical sampler, inputting each hundred-year-old stitch into a pixel grid, involves close analysis to the material form of samplers, made possible by the hard work of digitization by museum professionals." %} The vast majority of these 'A's appear on only one sampler, and some may have been mistakes as the sampler maker added an extra stitch here or there. 
 
@@ -102,5 +98,23 @@ This exercise highlights the way that sampler makers referred to their samplers 
 
 Stitching the word cloud, and making decisions on how to arrange the terms both aesthetically and thematically, gave me a chance to reflect on how samplers were presented and conceptualized in the act of sampler making itself.
 
+
+## **Loose Threads: A Conclusion**
+
+{% include essay/feature/aside.html
+   src=objectid="demo_001"](https://github.com/user-attachments/assets/93f903b6-7123-48c2-b46c-db867794c7fc
+   text="Ends of threads used in this project." %}
+
+I have been stitching for nearly six years. I have been coding for 3 months. Naturally, one of these acts comes a lot more naturally to me than the other.
+
+Embroidery becomes muscle memory if you do it enough. Threading the needle, finding the correct hole in the fabric between the warp and the weft without needing to look, knowing instinctively when there is a knot in the thread on the back of the fabric because my working thread has suddenly become an inch shorter. Trying out a new alphabet can slow the process down slightly, but by the second or third time I stitch a particular letter, I do not need to refer back to my pattern before I make the stitch.
+
+This is not to say the process of embroidery was entirely smooth sailing. There were many times I needed to undo several stitches because I had made a mistake with the placement of a stitch 20 stitches ago, or I realized there was a knot too late. Sometimes I changed my mind about how I wanted to lay out the design, and would need to start over. Careful planning at the start helped to prevent this, but there is only so much that can be done since the process of doing the embroidery made me reflect on the work in new ways and brought together new connections I hadn't seen before I started.
+
+I faced many stumbling blocks with my digital experiment. I started out with what I thought was a fairly comprehensive subset of categories in my csv file, but as I was filling in details from samplers into those columns, I thought of new elements I wanted to describe (like specific motifs, the materials that were used) or learned of new capabilities CollectionBuilder offered than I wanted to utilize (like linking sources for verses or related samplers) which meant I needed to go back to previously filled in objects to add the new details. The CollectionBuilder technology itself was challenging, from downloading the programs needed, becoming accustomed to VSCode and a new coding language, to going through the steps of building and personalizing my website and collection metadata. I hit a snag when trying to import my own metadata, as I needed to refresh the whole build in VS Code, but because I wasn't familiar with this process, I didn't know where I had gone wrong or what steps I had mixed up.
+
+At least when doing embroidery, it is somewhat satisfying to violently rip out stitches. I refrained from throwing my laptop at a wall. 
+
+And yet, through the methodical practice of editing the website, going between Google Sheets, VSCode, and GitHub, making minor changes and major ones, slowly over time, it became somewhat familiar. There is a tactility to these actions: knowing where to look on a screen, what buttons to click, which file to edit, the words to type on a keyboard, familiarity with the layout of a file. These are not intuitive, but they become intuitive over time. The process changes with practice.
 
 
