@@ -16,7 +16,7 @@ This is part of an ongoing project. Approximately 300 samplers are in this onlin
 
 ## **Making Her Mark**
 
-![Word cloud of embroidery signatures](objects/word_cloud.jpg)
+![Word cloud](assets/img/word_cloud.jpg)
 
 While samplers are visual objects, most of the samplers in the Ontario Samplers collection are simultaneously textual objects, and thus bring in the possibility of textual analysis. The text on samplers appears in two main categories (three if you include the rows of alphabets): the sampler maker's signature and the sampler verse. Not all samplers have one or both of these elements, but they are common throughout the collection.
 
