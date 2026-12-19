@@ -26,7 +26,7 @@ After transcribing the signatures of sampler's in the collection, I used Voyant 
 
 As there is a great deal of variation in the individual terms that appear in signatures, given that the majority of the terms refer the a name, date, or age. Further analysis on this part of the signatures would be interesting, but I decided to isolate for 'self-referential' terms, or terms that refer to the sampler or sampler-making process. Of the 301 samplers in the collection, 240 had a signature, and 58 of those had self-referential terms. Using Voyant, I found the frequency of those terms and converted it into a word cloud which I stitched. I decided to standardize spelling (ex. don and done, sampler/sempler/semplor, sewed/sowd, made by/fait par) for ease of analysis, though this variation is also interesting. {% include essay/feature/aside.html text="In some cases, it may have been the better idea to include these variations. For example, I included the sample/sampler as separate variants, but combined sampler, sempler, and semplor. However, once I had begun stitching the word cloud, making alterations or adding words would have added many hours to the project; this differentiates it from the digital form of the word cloud where such changes take the matter of seconds." %}
 
-{% include essay/feature/scrolly-media.html objectid="/objects/word_cloud.jpg" layout="sidecar" %}
+{% raw %}{% include essay/feature/scrolly-media.html objectid="/objects/word_cloud.jpg" layout="sidecar" %}
 
 | Word     | Frequency | Stitched Appearance |
 | -------- | --------- | ------------------- |
