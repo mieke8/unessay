@@ -15,15 +15,15 @@ This is part of an ongoing project. Approximately 300 samplers are in this onlin
 
 ## Embroidered Pedagogy
 
-{% include essay/feature/scrolly-media.html src="assets/img/age_of_maker.jpg" layout="sidecar" %}
-
 Sampler-making played a role in many girls' educations, teaching her how to sew and embroider, which were useful practical skills for homemaking in adulthood, as well as underlining valued aspects of her moral education as she stitched Biblical verses and religious hymns. The practice of stitching allows for a methodical, contemplative process, that may allow the stitcher to internalize or at least reflect on the teaching for a longer period of time.
-
-{% include essay/feature/scrolly-end.html %}
 
 Sewing alphabets on samplers, sometimes repeating the letters multiple times, starts to form muscle memory of how the stitches are shaped, not dissimilar to how handwriting is taught. Biblical and moral verses both gave the sampler maker the opportunity to practice this form of writing in thread, but also reflect the morals and values she was being taught. Beyond religious verses, embroidery samplers were used to teach other subjects such as geography, history, and math.{% include essay/feature/aside.html text="See, for example, a workbook by Maria Dobbs who embroidered her lessons alongside her written notes; Maria Dobbs, Embroidery Notebook, 2000.34.1, Wellington County Museum, Fergus, Ontario." %} It takes me about 15 minutes to an hour to stitch each word, depending on the length of the word or if stitches need to be undone and redone. An individual word, or line, or passage, is contemplated for a significantly longer period of time than when writing it by hand.
 
-{% include essay/feature/image-gallery.html objectid="/assets/img/dobbs1.jpg;/assets/img/dobbs2.jpg;/assets/img/dobbs3.jpg;/assets/img/dobbs4.jpg;/assets/img/dobbs5.jpg" alt="Maria Dobbs' Embroidery Notebook, Wellington County Museum" caption="Maria Dobbs' nineteenth century embroidery notebook. In combining my embroidered pieces and my written reflection, I took inspiration from Maria Dobbs' work, transformed into a digital medium" source="Wellington County Museum, 2000.34.1"%}
+{% include essay/feature/image-gallery.html objectid="/assets/img/dobbs1.jpg;/assets/img/dobbs2.jpg;/assets/img/dobbs3.jpg;/assets/img/dobbs4.jpg;/assets/img/dobbs5.jpg" alt="Maria Dobbs' Embroidery Notebook, Wellington County Museum" source="Wellington County Museum, 2000.34.1"%}
+
+[Maria Dobbs' nineteenth century embroidery notebook. In combining my embroidered pieces and my written reflection, I took inspiration from Maria Dobbs' work, transformed into a digital medium]
+
+<img style="float: right;" src="assets/img/age_of_maker.jpg">
 
 As part of this project, I wanted to reflect the information I had gained from the digital presentation of this collection. I could manipulate objects in CollectionBuilder and Google Sheets to glean patterns and trends such as when samplers were made, how old girls were when they stitched their samplers, when museums accessioned these objects, the variation of certain stitched elements, and the textual structure of sampler signatures. These would all make interesting charts and tables, and will lead to further close analysis, but I wanted to convert this data back into a physical form, extract it from the digital.
 
@@ -32,6 +32,7 @@ Creating the metadata behind Ontario Samplers was also not a fast process. Items
 Stitching the five embroidered pieces for this unessay took over 50 hours in total. It is difficult to qualify this type of work in comparison to other forms of academic study, just as digital history cannot be accurately compared to traditional modes of scholarship. The process is fundamentally different and transforms the nature of study. These reflections are in large part the things I was thinking about while stitching across many hours, giving myself time to contemplate the act of embroidery, the historical samplers I am studying, and my digital experiment.
 
 <img width="500" height="195" alt="bundle_exec1" src="https://github.com/user-attachments/assets/17a63cc6-9312-4262-bce2-ffe8ecca4e4f" />
+.
 <img width="500" height="60" alt="generate_embroidery1" src="https://github.com/user-attachments/assets/422d26f7-da60-4f8c-ab90-daf795748f75" />
 
 
@@ -86,7 +87,7 @@ As there is a great deal of variation in the individual terms that appear in sig
 | 1         | my       | small; light blue   |
 | 1         | for      | small; light blue   |
 
-
+.
 
 This exercise highlights the way that sampler makers referred to their samplers and the trends in terminology. Most of these signatures denote the labour involved in the process -- 'this work,' 'worked in [year]', 'wrought'. Some call attention to the act of completion -- 'finished', 'ended', 'done', 'executed'. Some reference to the textile nature of the sampler -- 'sewed', 'cloth' -- while one used the term 'engraved' instead, giving the thread a new tactile quality. While there are many references to the sampler as an object, the sampler maker might reference herself as well (as this was a highly gendered practice, though not exclusively), generally in the third person. Most samplers were made 'by' the stitcher, but several were made 'for' or given 'to' someone else.
 
