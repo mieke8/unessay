@@ -104,7 +104,7 @@ Stitching the word cloud, and making decisions on how to arrange the terms both 
 ## **Loose Threads: A Conclusion**
 
 {% include essay/feature/aside.html
-   src=https://github.com/user-attachments/assets/93f903b6-7123-48c2-b46c-db867794c7fc
+   src="https://github.com/user-attachments/assets/93f903b6-7123-48c2-b46c-db867794c7fc"
    text="Ends of threads used in this project." %}
 
 I have been stitching for nearly six years. I have been coding for 3 months. Naturally, one of these acts comes a lot more naturally to me than the other.
