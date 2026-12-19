@@ -16,7 +16,8 @@ This is part of an ongoing project. Approximately 300 samplers are in this onlin
 
 ## **Making Her Mark**
 
-<img width="1810" height="1135" alt="word_cloud" src="https://github.com/user-attachments/assets/85eca0ce-71bd-4d4e-a0db-cfb645fe21d6" />
+<img width="1200" height="752" alt="word_cloud1" src="https://github.com/user-attachments/assets/52e62ef2-3c9a-4004-8f92-03457c903b3d" />
+
 
 While samplers are visual objects, most of the samplers in the Ontario Samplers collection are simultaneously textual objects, and thus bring in the possibility of textual analysis. The text on samplers appears in two main categories (three if you include the rows of alphabets): the sampler maker's signature and the sampler verse. Not all samplers have one or both of these elements, but they are common throughout the collection.
 
