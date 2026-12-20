@@ -3,8 +3,8 @@ title: Embroidered Unessay
 order: 1
 ---
 
-{% include essay/feature/image-gallery.html objectid="/assets/img/date_stitched.jpg;/assets/img/accession_date.jpg;/assets/img/age_of_maker.jpg;/assets/img/alphabet_sampler.jpg;/assets/img/word_cloud.jpg" %} 
 {% include essay/feature/aside.html text="Five embroidered charts created for this unessay showing information about samplers in the Ontario Samplers collection. From left to right: Chart showing number of samplers made per 5-year period; chart showing date samplers were accessioned by museums per decade; chart showing the age of sampler makers when they stitched their samplers; chart showing the variety of ways the letter 'A' was stitched on samplers in the collection; and a word cloud of common words found in sampler signatures." %}
+{% include essay/feature/image-gallery.html objectid="/assets/img/date_stitched.jpg;/assets/img/accession_date.jpg;/assets/img/age_of_maker.jpg;/assets/img/alphabet_sampler.jpg;/assets/img/word_cloud.jpg" %} 
 
 ## **Starting Stitches: Introductory Notes**
 
@@ -12,11 +12,11 @@ Hundreds of embroidery samplers are preserved in museum collections across the p
 
 The diffusion of this form of artifact across so many different institutions complicates the academic study of these objects. While many of these museums have digital catalogues, there remain many without the resources (money or time) to build and maintain online collections, especially among smaller municipal museums. Different museums may catalogue or describe samplers in differing ways.{% include essay/feature/aside.html text="I found the samplers in this collection by keyword searching 'sampler', 'embroidery', 'needlework' in museum catalogues. See Ted Underwood, 'Theorizing Research Practices We Forgot to Theorize Twenty Years Ago,' *Representations*, vol. 127, no. 1, Aug. 2014, pp. 64–72, [link](https://www-jstor-org.proxy.library.carleton.ca/stable/10.1525/rep.2014.127.1.64) for a discussion on searching as a digital humanities practice." %}
 
-The Ontario Samplers website is intended to bridge these gaps across dozens of museums, and bring together this specific type of artifact for closer analysis as a single collection. CollectionBuilder offers features such as a timeline, a map tool of where collection items are located, and subject tagging which I have used to tag elements found on samplers. These features make it simpler to visualize differences, similarities, and trends across all of the samplers found in various Ontario museums. This is part of an ongoing project. Approximately 300 samplers are in this online collection, but efforts to locate other samplers, especially non-digitized ones, are ongoing. 
+The Ontario Samplers website is intended to bridge these gaps across dozens of museums, and bring together this specific type of artifact for closer analysis as a single collection.{% include essay/feature/aside.html text="[Ontario Samplers with CollectionBuilder](https://mieke8.github.io/ontariosamplers/)" %} CollectionBuilder offers features such as a timeline, a map tool of where collection items are located, and subject tagging which I have used to tag elements found on samplers. These features make it simpler to visualize differences, similarities, and trends across all of the samplers found in various Ontario museums. This is part of an ongoing project. Approximately 300 samplers are in this online collection, but efforts to locate other samplers, especially non-digitized ones, are ongoing. 
 
 Digitizing a material object transforms it. The online catalogue lends it a new material quality, made up of pixels and 1s and 0s, in the layout of the webpage, the details that are described and brought attention to. In this project, I sought to play with this digital transformation from historical samplers as a tactile objects, to digital objects in online collections, to embroidering the information I gleaned from the digital experiment, and then finally digitizing that process in this webpage. These are the results.
 
-## Embroidered Pedagogy
+## **Embroidered Pedagogy**
 
 <img width="350" alt="age_of_maker1" src="https://github.com/user-attachments/assets/63f5888e-d466-4c5a-97ae-33ddd2619cf7" />
 {% include essay/feature/aside.html text="Chart of the number of samplers made, organized by the age of the maker." %}
@@ -39,7 +39,30 @@ Stitching the five embroidered pieces for this unessay took over 50 hours in tot
 
 <img width="600" height="73" alt="generate_embroidery1" src="https://github.com/user-attachments/assets/af7c6786-51bb-4ae2-9153-0a782d24abe2" />
 
+## **Open History and Visible Threads**
+{% include essay/feature/aside.html text="Ahart of the number of samplers made by date, per 5 years and a chart of the number of samplers accessioned per decade in Ontario museums." %}
+<img width="600" height="687" alt="date_stitched1" src="https://github.com/user-attachments/assets/84301e69-696d-4082-a822-5dd1277a9c20" />
+<img width="600" height="800" alt="accession_date1" src="https://github.com/user-attachments/assets/f65d1c4b-3bc9-4e80-964d-ac1669d58d25" />
 
+This project has made me reflect on the processes behind both digital history and sampler making. One of the fundamental principles scholars should keep in mind is the possibility of open process work in the digital humanities (and beyond). 
+
+The Ontario Samplers collection is stored in a GitHub repository, which includes version control as changes were made to the code. CollectionBuilder, an open source project, is designed with such openness in mind, as metadata is automatically available for download by users. This promotes reproduction of the study, using the same data and analysis, or replication of the metadata categories onto different objects, for example samplers from other areas of the world. This also allows for more robust study, as anyone can take this collection of samplers and analyze it in a totally novel way. The goal with this project is to create a more accessible database for my personal study that will also benefit the larger community.
+
+{% include essay/feature/image-gallery.html objectid="/assets/img/process1e.jpg;/assets/img/process2e.jpg;/assets/img/process3e.jpg;/assets/process4e.jpg;/assets/img/word_cloud.jpg" %}
+{% include essay/feature/aside.html text="Process photos with the stages of stitching the word cloud embroidery." %}
+
+The processes behind sampler-making are, in general, fairly opaque. Many of the samplers in the Ontario Samplers collection lack provenance information. Even where the maker is known, it is difficult, if not impossible, to determine the exact circumstances of how they made the sampler. References to samplers and embroidery appears to be rare in letters, journals, or other textual personal sources. Yet, they are date-stamped and attributed in a way that most material objects are not. The majority of samplers in the Ontario Samplers database are made by named individuals, many sampler signatures state the year it was made and the age of it's maker, sometimes a location or school name is given which provides a sense of place. 
+
+A more fundamental aspect of process is encoded in the stitches. It is evident in some samplers exactly where the stitcher ran out of thread and switched to a different colour, sometimes in the middle of a word. If a sampler maker has multiple samplers still extant, this can reveal how their embroidery improved over time with practice.
+
+{% include essay/feature/image-gallery.html objectid="samp0039;samp0040;samp0098;samp0184" %}
+
+The back of the sampler provides key information on how it was made. The back shows the difference between the English cross stitch method (where the full X is stitched before moving on to the next stitch) and the Danish method (where the bottom half stitch / is stitched for a row in one direction before filling in the top stitch \ on the return). One can also see where the thread was accidentally knotted or tangled, places where the sampler maker went back to fill in a stitch they missed. The backs of samplers are sometimes digitized on collection websites, though more often than not physical study of the object in-person is needed to gain access to this information. 
+
+{% include essay/feature/image-gallery.html objectid="/assets/img/backing.jpg;/assets/img/backing2.jpg;/assets/img/backbillings1.jpg;/assets/img/backbillings2.jpg" %}
+{% include essay/feature/aside.html text="The backs of unessay samplers and the historical samplers of Sally Billings and Cynthia Harkness, Billings Museum, Ottawa." %}
+
+While doing so would ruin the sampler, it is theoretically possible to unstitch a sampler and determine the exact path of the needle through fabric 200 years ago. Embroidery has a relatively simple 'undo' function. Stitches can be unpicked, threads can be cut. There is rarely any visible trace of where a mistake or a new decision was made, though sometimes the unstitching is violent enough to fray the working thread and leave behind coloured fuzz embedded in the fabric, or the fabric becomes warped where the thread once was. This is interesting to reflect on while doing my own stitching (and unstitching), but is also important to note when examining historical samplers, especially ones where the thread or fabric has degrades severely over time and only traces of certain words or motifs remain.
 
 ## **Iterations**
 
