@@ -39,15 +39,21 @@ Stitching the five embroidered pieces for this unessay took over 50 hours in tot
 
 <img width="600" height="73" alt="generate_embroidery1" src="https://github.com/user-attachments/assets/af7c6786-51bb-4ae2-9153-0a782d24abe2" />
 
-## **Open History and Visible Threads**{% include essay/feature/aside.html text="A chart of the number of samplers made by date, per 5 years and a chart of the number of samplers accessioned per decade in Ontario museums." %}
-<img width="300" alt="date_stitched1" src="https://github.com/user-attachments/assets/84301e69-696d-4082-a822-5dd1277a9c20" />
-<img width="300" alt="accession_date1" src="https://github.com/user-attachments/assets/f65d1c4b-3bc9-4e80-964d-ac1669d58d25" />
+## **Open History and Visible Threads**
+
+<img width="290" alt="date_stitched1" src="https://github.com/user-attachments/assets/84301e69-696d-4082-a822-5dd1277a9c20" />
+<img width="290" alt="accession_date1" src="https://github.com/user-attachments/assets/f65d1c4b-3bc9-4e80-964d-ac1669d58d25" />
+{% include essay/feature/aside.html text="A chart of the number of samplers made by date, per 5 years and a chart of the number of samplers accessioned per decade in Ontario museums." %}
 
 This project has made me reflect on the processes behind both digital history and sampler making. One of the fundamental principles scholars should keep in mind is the possibility of open process work in the digital humanities (and beyond). 
 
+Advocates for an Open Notebook History approach emphasize the benefits of providing access to notes and research throughout the process of a historical project, not only as the end results of the study. This allows for the broader scholarly community to identify problems in methodology or data, which strengthens scholarship. Mistakes and missteps are part of the scholarly endeavour, and acknowledging that can be a fruitful exercise. Moreover, it allows scholars to bring their own perspectives to a subject, collaborate, and share discoveries.{% include essay/feature/aside.html text="W. Caleb McDaniel, 'Open Notebook History,' May 22 2013, [link](http://wcaleb.org/blog/open-notebook-history)." %}
+
+Another aspect of open history is the pre-emptive care of projects when they are over or can no longer be actively maintained. As exemplified by and discussed in the Endings Project, digital humanities projects face certain unique vulnerabilities due to reliance on digital technologies which themselves may be updated or left to degrade.{% include essay/feature/aside.html text="Martin Holmes and Joey Takeda, ‘From Tamagotchis to Pet Rocks: On Learning to Love Simplicity through the Endings Principles’. Digital Humanities Quarterly, vol. 017, no. 1, May 2023." %} It is important, as historians and other humanists, to be mindful of the futurity of the project, in a way our historical sources generally have not.
+
 The Ontario Samplers collection is stored in a GitHub repository, which includes version control as changes were made to the code. CollectionBuilder, an open source project, is designed with such openness in mind, as metadata is automatically available for download by users. This promotes reproduction of the study, using the same data and analysis, or replication of the metadata categories onto different objects, for example samplers from other areas of the world. This also allows for more robust study, as anyone can take this collection of samplers and analyze it in a totally novel way. The goal with this project is to create a more accessible database for my personal study that will also benefit the larger community.
 
-{% include essay/feature/image-gallery.html objectid="/assets/img/process1e.jpg;/assets/img/process2e.jpg;/assets/img/process3e.jpg;/assets/process4e.jpg;/assets/img/word_cloud.jpg" %}
+{% include essay/feature/image-gallery.html objectid="/assets/img/process1e.jpg;/assets/img/process2e.jpg;/assets/img/process3e.jpg;/assets/img/process4e.jpg;/assets/img/word_cloud.jpg" %}
 {% include essay/feature/aside.html text="Process photos with the stages of stitching the word cloud embroidery." %}
 
 The processes behind sampler-making are, in general, fairly opaque. Many of the samplers in the Ontario Samplers collection lack provenance information. Even where the maker is known, it is difficult, if not impossible, to determine the exact circumstances of how they made the sampler. References to samplers and embroidery appears to be rare in letters, journals, or other textual personal sources. Yet, they are date-stamped and attributed in a way that most material objects are not. The majority of samplers in the Ontario Samplers database are made by named individuals, many sampler signatures state the year it was made and the age of it's maker, sometimes a location or school name is given which provides a sense of place. 
@@ -55,11 +61,12 @@ The processes behind sampler-making are, in general, fairly opaque. Many of the 
 A more fundamental aspect of process is encoded in the stitches. It is evident in some samplers exactly where the stitcher ran out of thread and switched to a different colour, sometimes in the middle of a word. If a sampler maker has multiple samplers still extant, this can reveal how their embroidery improved over time with practice.
 
 {% include essay/feature/image-gallery.html objectid="samp0039;samp0040;samp0098;samp0184" %}
+{% include essay/feature/aside.html text="Two samplers made by the same girl and two samplers showing thread changes." %}
 
 The back of the sampler provides key information on how it was made. The back shows the difference between the English cross stitch method (where the full X is stitched before moving on to the next stitch) and the Danish method (where the bottom half stitch / is stitched for a row in one direction before filling in the top stitch \ on the return). One can also see where the thread was accidentally knotted or tangled, places where the sampler maker went back to fill in a stitch they missed. The backs of samplers are sometimes digitized on collection websites, though more often than not physical study of the object in-person is needed to gain access to this information. 
 
 {% include essay/feature/image-gallery.html objectid="/assets/img/backing.jpg;/assets/img/backing2.jpg;/assets/img/backbillings1.jpg;/assets/img/backbillings2.jpg" %}
-{% include essay/feature/aside.html text="The backs of unessay samplers and the historical samplers of Sally Billings and Cynthia Harkness, Billings Museum, Ottawa." %}
+{% include essay/feature/aside.html text="The backs of my unessay samplers and the historical samplers of Sally Billings and Cynthia Harkness, Billings Museum, Ottawa." %}
 
 While doing so would ruin the sampler, it is theoretically possible to unstitch a sampler and determine the exact path of the needle through fabric 200 years ago. Embroidery has a relatively simple 'undo' function. Stitches can be unpicked, threads can be cut. There is rarely any visible trace of where a mistake or a new decision was made, though sometimes the unstitching is violent enough to fray the working thread and leave behind coloured fuzz embedded in the fabric, or the fabric becomes warped where the thread once was. This is interesting to reflect on while doing my own stitching (and unstitching), but is also important to note when examining historical samplers, especially ones where the thread or fabric has degrades severely over time and only traces of certain words or motifs remain.
 
@@ -77,7 +84,7 @@ In *[A]lphabet Sampler*, I wanted to examine the variety in representations of t
 
 By assembling the Ontario Samplers collection, there is a vast resource in which to analyze and refer to in new samplers. This recreates the process of iteration and referral that has always been involved in sampler making, but at a much broader and more remote scale, made possible by digital functionalities.
 
-At the same time as the *[A]lphabet Sampler* draws attention to the variety of representations of a letter, it also represents a flaw in the entire project.  In this embroidery, the viewer can examine how one letter was stitched in its myriad variations, but it is taken away from the rest of the font and its context. With Ontario Samplers, I bring together samplers from dozens of institutions, allowing greater access and cross-comparison, but it also decontextualizes the samplers from their provenance. With the website, one can analyze elements and trends in these samplers, but it does not allow a fulsome understanding of the sampler's maker or the other material and textual evidence of their lives.
+At the same time as the *[A]lphabet Sampler* draws attention to the variety of representations of a letter, it also represents a flaw in the entire project.  In this embroidery, the viewer can examine how one letter was stitched in its myriad variations, but it is taken away from the rest of the font and its context. With Ontario Samplers, I bring together samplers from dozens of institutions, allowing greater access and cross-comparison, but it also decontextualizes the samplers from their provenance and their archival bonds. These inalienable archival bonds are formed by the interrelatedness of objects, and the functions of their creation and curation in archival spaces.{% include essay/feature/aside.html text="André Pacheco and Carlos Guardado da Silva, 'From the Archival Bond to the Informational Bond,' Preservation, Digital Technology & Culture 52, no. 2 (2023): 52, https://doi.org/10.1515/pdtc-2023-0004." %} With the website, one can analyze elements and trends in these samplers, but it does not allow a fulsome understanding of the sampler's maker or the other material and textual evidence of their lives, without further investigation into the objects.
 
 
 ## **Making Her Mark: Sampler Signatures**
@@ -124,7 +131,7 @@ This exercise highlights the way that sampler makers referred to their samplers 
 Stitching the word cloud, and making decisions on how to arrange the terms both aesthetically and thematically, gave me a chance to reflect on how samplers were presented and conceptualized in the act of sampler making itself.
 
 
-## **Loose Threads: A Conclusion**
+## **Loose Threads**
 
 <img width="600" height="450" alt="threadends" src="https://github.com/user-attachments/assets/fa1df619-1d8c-49f5-adea-18a1535d9c36" />
 {% include essay/feature/aside.html text="The cut-off ends of threads used in this project." %}
@@ -140,5 +147,45 @@ I faced many stumbling blocks with my digital experiment. I started out with wha
 At least when doing embroidery, it is somewhat satisfying to violently rip out stitches. I refrained from throwing my laptop at a wall. 
 
 And yet, through the methodical practice of editing the website, going between Google Sheets, VSCode, and GitHub, making minor changes and major ones, slowly over time, it became somewhat familiar. There is a tactility to these actions: knowing where to look on a screen, what buttons to click, which file to edit, the words to type on a keyboard, familiarity with the layout of a file. These are not intuitive, but they become intuitive over time. The process changes with practice.
+
+
+## **Bibliography**
+
+Anonymous. Embroidery sampler. Bruce County, Southampton, Ontario. 2019.100.026. [https://brucemuseum.pastperfectonline.com/webobject/C5A618A6-7BEA-42BE-A097-531576552117](https://brucemuseum.pastperfectonline.com/webobject/C5A618A6-7BEA-42BE-A097-531576552117).
+
+Billings, Sally. Sampler. 1835. 78.743. Billings Museum, Ottawa, Ontario.
+
+CollectionBuilder. Center for Digital Inquiry and Learning, University of Idaho. https://collectionbuilder.github.io/.
+
+Dobbs, Maria. Embroidery Notebook. 2000.34.1. Wellington County Museum, Fergus, Ontario.
+
+Flett, Elizabeth. 1876 c. Embroidery sampler. Bruce County, Southampton, Ontario. 963.078.003. [https://brucemuseum.pastperfectonline.com/webobject/8E00BFE8-334F-4843-9F30-900637479316](https://brucemuseum.pastperfectonline.com/webobject/8E00BFE8-334F-4843-9F30-900637479316).
+
+Flett, Ellen. 1876. Embroidery sampler. Bruce County, Southampton, Ontario. 963.065.007. [https://brucemuseum.pastperfectonline.com/webobject/EC28B936-78E6-4742-AB5D-503359985948](https://brucemuseum.pastperfectonline.com/webobject/EC28B936-78E6-4742-AB5D-503359985948).
+
+Harkness, Cynthia. Sampler. 1785. 78.8.742. Billings Museum, Ottawa, Ontario.
+
+Inglis, Isabella. 1868. Embroidery sampler. Grey Roots, Owen Sound, Ontario. 1959.046.016. [https://greyroots.pastperfectonline.com/webobject/172EB6AF-E5AB-4211-8A5B-795345201792](https://greyroots.pastperfectonline.com/webobject/172EB6AF-E5AB-4211-8A5B-795345201792).
+
+Inglis, Isabella. Embroidery sampler. Grey Roots, Owen Sound, Ontario. 1959.046.032.[https://greyroots.pastperfectonline.com/webobject/44EC170C-BE45-47DB-9BCB-525963660346](https://greyroots.pastperfectonline.com/webobject/44EC170C-BE45-47DB-9BCB-525963660346).
+
+McDaniel, W. Caleb. "Open Notebook History." May 22, 2013. http://wcaleb.org/blog/open-notebook-history.
+
+Pacheco, André, and Carlos Guardado da Silva. “From the Archival Bond to the Informational Bond.” Preservation, Digital Technology & Culture 52, no. 2 (2023): 49–58. [https://doi.org/10.1515/pdtc-2023-0004](https://doi.org/10.1515/pdtc-2023-0004).
+
+Remer, Ashley E. “Lesson Object as Object Lesson: The Embroidery Sampler.” The Journal of the History of Childhood and Youth 12, no. 3 (2019): 345–52.
+
+Ring, Betty. Girlhood Embroidery: American Samplers and Pictorial Needlework, 1650-1850. Vol. 1. Alfred A. Knopf, 1993.
+
+Rogers, Sarah Ann. 1794. Embroidery sampler. Agnes Etherington Art Center, Kingston, Ontario. 63-003.04. [https://agnes.queensu.ca/explore/collections/object/sampler-6/](https://agnes.queensu.ca/explore/collections/object/sampler-6/).
+
+Sinclair, Stefan, and Geoffrey Rockwell, *Voyant Tools*, v. 2.6.26, 2026. https://voyant.lincsproject.ca/.
+
+Tiadd, Caroline. 1869. Embroidery sampler. Niagara Falls Museums, Niagara Falls, Ontario. L961.D.046.001. [https://niagarafalls.pastperfectonline.com/webobject/6F93A225-5961-4C36-98CB-801623553390](https://niagarafalls.pastperfectonline.com/webobject/6F93A225-5961-4C36-98CB-801623553390).
+
+Tiadd, Jisaette. 1870. Embroidery sampler. Niagara Falls Museums, Niagara Falls, Ontario. L961.D.046. [https://niagarafalls.pastperfectonline.com/webobject/0E02FB42-BEF3-4871-9992-298879954722](https://niagarafalls.pastperfectonline.com/webobject/0E02FB42-BEF3-4871-9992-298879954722).
+
+Underwood, Ted. "Theorizing Research Practices We Forgot to Theorize Twenty Years Ago." Representations*, vol. 127, no. 1, Aug. 2014, pp. 64–72, https://www-jstor-org.proxy.library.carleton.ca/stable/10.1525/rep.2014.127.1.64. 
+
 
 
