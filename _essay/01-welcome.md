@@ -40,9 +40,9 @@ Stitching the five embroidered pieces for this unessay took over 50 hours in tot
 <img width="600" height="73" alt="generate_embroidery1" src="https://github.com/user-attachments/assets/af7c6786-51bb-4ae2-9153-0a782d24abe2" />
 
 ## **Open History and Visible Threads**
-{% include essay/feature/aside.html text="Ahart of the number of samplers made by date, per 5 years and a chart of the number of samplers accessioned per decade in Ontario museums." %}
-<img width="600" height="687" alt="date_stitched1" src="https://github.com/user-attachments/assets/84301e69-696d-4082-a822-5dd1277a9c20" />
-<img width="600" height="800" alt="accession_date1" src="https://github.com/user-attachments/assets/f65d1c4b-3bc9-4e80-964d-ac1669d58d25" />
+{% include essay/feature/aside.html text="A chart of the number of samplers made by date, per 5 years and a chart of the number of samplers accessioned per decade in Ontario museums." %}
+<img width="300" alt="date_stitched1" src="https://github.com/user-attachments/assets/84301e69-696d-4082-a822-5dd1277a9c20" />
+<img width="300" alt="accession_date1" src="https://github.com/user-attachments/assets/f65d1c4b-3bc9-4e80-964d-ac1669d58d25" />
 
 This project has made me reflect on the processes behind both digital history and sampler making. One of the fundamental principles scholars should keep in mind is the possibility of open process work in the digital humanities (and beyond). 
 
