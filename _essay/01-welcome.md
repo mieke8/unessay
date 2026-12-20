@@ -19,7 +19,7 @@ Digitizing a material object transforms it. The online catalogue lends it a new 
 ## **Embroidered Pedagogy**
 
 <img width="350" alt="age_of_maker1" src="https://github.com/user-attachments/assets/63f5888e-d466-4c5a-97ae-33ddd2619cf7" />
-{% include essay/feature/aside.html text="Chart of the number of samplers made, organized by the age of the maker." %}
+{% include essay/feature/aside.html text="Chart of the number of samplers made, organized by the age of the maker. Colour and font inspired by the sampler of Margaret Jane Peters, Wellington County Museum, Fergus, Ontario, 1998.29.1, [link](https://wcma.pastperfectonline.com/webobject/CC8FC1BD-6BBA-46AC-8CDA-800062379008). Each cross stitch represents one sampler in the collection." %}
 
 Sampler-making played a role in many girls' educations, teaching her how to sew and embroider, which were useful practical skills for homemaking in adulthood, as well as underlining valued aspects of her moral education as she stitched Biblical verses and religious hymns.{% include essay/feature/aside.html text="Ashley E. Remer, 'Lesson Object as Object Lesson: The Embroidery Sampler,' *The Journal of the History of Childhood and Youth 12*, no. 3 (2019): 347." %} The practice of stitching allows for a methodical, contemplative process, that may allow the stitcher to internalize or at least reflect on the teaching for a longer period of time.
 
@@ -81,7 +81,7 @@ Samplers are not pieces of artwork made in isolation. Sampler makers took design
 
 {% include essay/feature/image-gallery.html objectid="samp0093;samp0094;samp0102;samp0103" %}
 
-In *[A]lphabet Sampler*, I wanted to examine the variety in representations of the letter 'A' throughout the sampler corpus. I viewed each image, compiled in the metadata, and traced the stitches in my patterning software each time I found a novel form.{% include essay/feature/aside.html text="While not a traditional tool of the digital humanities, I would like to consider the cross stitch pattern maker WinStitch as a valuable digital historical resource. Creating a pattern from a historical sampler, inputting each hundred-year-old stitch into a pixel grid, involves close analysis to the material form of samplers, made possible by the hard work of digitization by museum professionals." %} The vast majority of these 'A's appear on only one sampler, and some may have been mistakes as the sampler maker added an extra stitch here or there. 
+With *[A]lphabet Sampler*, I wanted to examine the variety in representations of the letter 'A' throughout the sampler corpus. I viewed each image, compiled in the metadata, and traced the stitches in my patterning software each time I found a novel form.{% include essay/feature/aside.html text="While not a traditional tool of the digital humanities, I would like to consider the cross stitch pattern maker WinStitch as a valuable digital historical resource. Creating a pattern from a historical sampler, inputting each hundred-year-old stitch into a pixel grid, involves close analysis to the material form of samplers, made possible by the hard work of digitization by museum professionals." %} The vast majority of these 'A's appear on only one sampler, and some may have been mistakes as the sampler maker added an extra stitch here or there. 
 
 By assembling the *Ontario Samplers* collection, there is a vast resource in which to analyze and refer to in new samplers. This recreates the process of iteration and referral that has always been involved in sampler making, but at a much broader and more remote scale, made possible by digital functionalities.
 
@@ -99,7 +99,7 @@ The verses are typically copies from the Bible, religious hymns, or other sample
 
 An even more common element on samplers, and one with more uniform conventions, is the maker's signature, which provides some combination of details about the maker's name, age, the date, their location, or where they were taught. 
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/33a9cdbd-28a0-4166-b684-690b62ebe0aa" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/33a9cdbd-28a0-4166-b684-690b62ebe0aa" />
 {% include essay/feature/aside.html text="Word cloud screenshot from Voyant Tools." %}
 
 After transcribing the signatures of sampler's in the collection, I used Voyant Tools and Google Sheets for a textual analysis of the structure and words used in the signatures. As there is a great deal of variation in the individual terms that appear in signatures, given that the majority of the terms refer the a name, date, or age. Further analysis on this part of the signatures would be fruitful, but I decided to isolate for 'self-referential' terms, or terms that refer to the sampler or sampler-making process. Of the 301 samplers in the collection, 240 had a signature, and 58 of those had self-referential terms. Using Voyant, I found the frequency of those terms and converted it into a word cloud which I stitched. I decided to standardize spelling (ex. don and done, sampler/sempler/semplor, sewed/sowd, made by/fait par) for ease of analysis, though this variation is also interesting. {% include essay/feature/aside.html text="In some cases, it may have been the better idea to include these variations. For example, I included the sample/sampler as separate variants, but combined sampler, sempler, and semplor. However, once I had begun stitching the word cloud, making alterations or adding words would have added many hours to the project; this differentiates it from the digital form of the word cloud where such changes take the matter of seconds." %}
@@ -175,6 +175,8 @@ McDaniel, W. Caleb. "Open Notebook History." (May 22, 2013). http://wcaleb.org/b
 
 Pacheco, André, and Carlos Guardado da Silva. “From the Archival Bond to the Informational Bond.” *Preservation, Digital Technology & Culture 52*, no. 2 (2023): 49–58. [https://doi.org/10.1515/pdtc-2023-0004](https://doi.org/10.1515/pdtc-2023-0004).
 
+Peters, Margaret Jane. 1867. Embroidery sampler. Wellington County Museum, Fergus, Ontario. 1998.29.1. https://wcma.pastperfectonline.com/webobject/CC8FC1BD-6BBA-46AC-8CDA-800062379008.
+
 Remer, Ashley E. “Lesson Object as Object Lesson: The Embroidery Sampler.” *The Journal of the History of Childhood and Youth 12,* no. 3 (2019): 345–52.
 
 Ring, Betty. *Girlhood Embroidery: American Samplers and Pictorial Needlework, 1650-1850.* Vol. 1. Alfred A. Knopf, 1993.
@@ -183,7 +185,7 @@ Rogers, Sarah Ann. 1794. Embroidery sampler. Agnes Etherington Art Center, Kings
 
 Schöch, Christof. "Repetitive Research: A Conceptual Space and Terminology of Replication, Reproduction, Revision, Reanalysis, Reinvestigation and Reuse in Digital Humanities." *International Journal of Digital Humanities*, *5* (2023): 373–403. https://doi.org/10.1007/s42803-023-00073-y.
 
-Sinclair, Stefan, and Geoffrey Rockwell. *Voyant Tools*. v. 2.6.26. 2026. https://voyant.lincsproject.ca/.
+Sinclair, Stefan, and Geoffrey Rockwell. *Voyant Tools*. Version 2.6.26. 2026. https://voyant.lincsproject.ca/.
 
 Tiadd, Caroline. 1869. Embroidery sampler. Niagara Falls Museums, Niagara Falls, Ontario. L961.D.046.001. [https://niagarafalls.pastperfectonline.com/webobject/6F93A225-5961-4C36-98CB-801623553390](https://niagarafalls.pastperfectonline.com/webobject/6F93A225-5961-4C36-98CB-801623553390).
 
